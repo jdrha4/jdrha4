@@ -1,4 +1,4 @@
-Backend engineer in Zlín, Czech Republic. MSc in software engineering, Tomas Bata University.
+Backend engineer in Zlín, Czech Republic. Ing. in software engineering, Tomas Bata University.
 
 **What's here** — [email-impersonation-detection](https://github.com/jdrha4/email-impersonation-detection),
 my master's thesis prototype: per-sender authorship verification on the Enron corpus, with its
